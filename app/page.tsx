@@ -179,9 +179,25 @@ export default function Home() {
             <p className="font-sans text-xs text-harbor-text/40 uppercase tracking-wider">
               Harbor © {new Date().getFullYear()}
             </p>
-            <p className="font-mono text-xs text-harbor-text/40">
-              A coordination desk
-            </p>
+            <div className="flex items-center gap-6">
+              <a
+                href="https://x.com/haarborlabs.cc"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-sans text-xs text-harbor-text/40 uppercase tracking-wider hover:text-harbor-text/70 transition-colors"
+              >
+                X / Twitter
+              </a>
+              <span className="text-harbor-text/20">·</span>
+              <a
+                href="https://github.com/harbor-labs404/harbor"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-sans text-xs text-harbor-text/40 uppercase tracking-wider hover:text-harbor-text/70 transition-colors"
+              >
+                GitHub
+              </a>
+            </div>
           </div>
         </div>
       </footer>

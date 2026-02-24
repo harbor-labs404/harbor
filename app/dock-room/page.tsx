@@ -205,11 +205,29 @@ export default function DockRoom() {
             <p className="font-sans text-xs text-harbor-text/40 uppercase tracking-wider">
               Harbor © {new Date().getFullYear()}
             </p>
-            <Link href="/">
-              <p className="font-sans text-xs text-harbor-text/40 uppercase tracking-wider hover:text-harbor-text/60 transition-colors">
+            <div className="flex items-center gap-6">
+              <a
+                href="https://x.com/haarborlabs.cc"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-sans text-xs text-harbor-text/40 uppercase tracking-wider hover:text-harbor-text/70 transition-colors"
+              >
+                X / Twitter
+              </a>
+              <span className="text-harbor-text/20">·</span>
+              <a
+                href="https://github.com/harbor-labs404/harbor"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-sans text-xs text-harbor-text/40 uppercase tracking-wider hover:text-harbor-text/70 transition-colors"
+              >
+                GitHub
+              </a>
+              <span className="text-harbor-text/20">·</span>
+              <Link href="/" className="font-sans text-xs text-harbor-text/40 uppercase tracking-wider hover:text-harbor-text/60 transition-colors">
                 ← Back to Main
-              </p>
-            </Link>
+              </Link>
+            </div>
           </div>
         </div>
       </footer>
