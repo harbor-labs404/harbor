@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #0B0B0B;
+  color: #F2F1ED;
+}
+
+::selection {
+  background-color: rgba(242, 241, 237, 0.2);
+  color: #F2F1ED;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
